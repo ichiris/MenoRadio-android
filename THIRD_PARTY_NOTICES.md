@@ -65,6 +65,6 @@ The Apache License 2.0 text covering Media3 and these Apache-licensed runtime
 components is distributed in the APK as `assets/apache-2.0.LICENSE.txt`.
 
 MenoRadio is an independent, unofficial client. It is not affiliated with or
-endorsed by NetEase Cloud Music, LyricEase, or the open-source projects listed
+endorsed by NetEase Cloud Music, or the open-source projects listed
 above. NetEase Cloud Music names, service data, and artwork belong to their
 respective owners.
